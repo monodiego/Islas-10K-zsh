@@ -27,7 +27,7 @@ Requiere: `zsh`, `git`, `curl`, `fontconfig`, Oh My Zsh y Powerlevel10k. El inst
 ## Instalación rápida
 
 ```bash
-git clone <URL-DE-TU-REPO> Islas-10K-zsh
+git clone https://github.com/monodiego/Islas-10K-zsh.git
 cd Islas-10K-zsh
 ./install.sh
 ```
